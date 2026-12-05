@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>% de Estrangeiros por Curso</title>
+</head>
+<body>
+    <h1>Percentagem de Estrangeiros (Cursos > 100 Alunos)</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Município</th>
+                <th>Estabelecimento</th>
+                <th>Curso</th>
+                <th>% Estrangeiros</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in data %}
+            <tr>
+                <td>{{ row['Municipio'] }}</td>
+                <td>{{ row['Estabelecimento'] }}</td>
+                <td>{{ row['Curso'] }}</td>
+                <td>{{ row['PercentagemEstrangeiros'] }}%</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

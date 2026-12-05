@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Cursos > 200 Estrangeiros</title>
+</head>
+<body>
+    <h1>Cursos com Mais de 200 Estudantes Estrangeiros</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Curso</th>
+                <th>Estabelecimento</th>
+                <th>Município</th>
+                <th>Distrito</th>
+                <th>Estrangeiros</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in data %}
+            <tr>
+                <td>{{ row['Curso'] }}</td>
+                <td>{{ row['Estabelecimento'] }}</td>
+                <td>{{ row['Municipio'] }}</td>
+                <td>{{ row['Distrito'] }}</td>
+                <td>{{ row['Estrangeiro'] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

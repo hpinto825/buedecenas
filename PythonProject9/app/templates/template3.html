@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Cursos > 70% Mulheres</title>
+</head>
+<body>
+    <h1>Cursos com Mais de 70% de Mulheres</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Código</th>
+                <th>Curso</th>
+                <th>Mulheres</th>
+                <th>Total</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in data %}
+            <tr>
+                <td>{{ row['CodigoCurso'] }}</td>
+                <td>{{ row['Curso'] }}</td>
+                <td>{{ row['Mulheres'] }}</td>
+                <td>{{ row['Total'] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>

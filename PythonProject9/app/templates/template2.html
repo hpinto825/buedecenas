@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Cursos > 500 Alunos</title>
+</head>
+<body>
+    <h1>Cursos com Mais de 500 Alunos</h1>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Curso</th>
+                <th>Ciclo</th>
+                <th>Total de Alunos</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for row in data %}
+            <tr>
+                <td>{{ row['Curso'] }}</td>
+                <td>{{ row['Ciclo'] }}</td>
+                <td>{{ row['Total'] }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</body>
+</html>
